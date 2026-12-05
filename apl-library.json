@@ -1,0 +1,20 @@
+{
+  "name": "pipupgrade",
+  "package": "pipupgrade",
+  "version": "1.0.0",
+  "title": "مكتبة pipupgrade — مكتبة pipupgrade للغة APL للغة APL",
+  "description": "مكتبة pipupgrade للغة APL. كلمات عربية للغة APL تلف حزمة pipupgrade.",
+  "entry": "pipupgrade_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pipupgrade"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pipupgrade"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pipupgrade"
+}
