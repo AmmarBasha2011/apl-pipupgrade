@@ -3,7 +3,7 @@
  "package": "pipupgrade",
  "version": "1.0.0",
  "title": "مكتبة pipupgrade للغة APL",
- "description": "مكتبة pipupgrade للغة APL. كلمات عربية للغة APL تلف حزمة pipupgrade.",
+ "description": "ترقية كل حزم بايثون بأسماء عربية: الأوامر والتخزين المؤقت والأخطاء.",
  "entry": "pipupgrade_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
